@@ -1,0 +1,20 @@
+# Muse configuration.
+# Copy this file to config.toml (or run:  python -m muse init) and fill it in.
+# config.toml is git-ignored. Never commit a real key.
+#
+# The only key you need is a free Gemini key. Without it, Muse still gives you a daily
+# prompt and keeps your story, it just will not give live feedback.
+
+[assistant]
+units = "metric"
+use_reference = true
+
+[keys]
+gemini_api_key = ""
+anthropic_api_key = ""
+
+[think]
+provider = "gemini"
+gemini_model = "gemini-3.5-flash-lite"
+gemini_backup_models = ["gemini-3.5-flash", "gemini-3.6-flash"]
+claude_model = "claude-opus-5-5"
